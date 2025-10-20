@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class Ocean1 {
 
-    @Autowired
+    @Autowired                  //аннотация для автосвязывания поля (Тперь Ocean1 как родитель для Island2)
     private Island2 island;
 
     @Override
